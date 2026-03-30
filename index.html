@@ -1,0 +1,110 @@
+﻿<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conheça a Caverna e organize seu projeto no digital</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #0a192f;
+            font-family: 'Inter', sans-serif;
+        }
+        .serif-font {
+            font-family: 'Playfair Display', serif;
+        }
+        .video-container {
+            background-color: #000;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+        }
+        .btn-common {
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            min-height: 3.5rem;
+            text-decoration: none;
+        }
+        .btn-blue {
+            background-color: #3b82f6;
+        }
+        .btn-blue:hover {
+            background-color: #2563eb;
+            transform: translateY(-2px);
+        }
+        .btn-green {
+            background-color: #10b981;
+        }
+        .btn-green:hover {
+            background-color: #059669;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body class="text-white antialiased">
+
+
+    <!-- Contentor Principal -->
+    <main class="max-w-4xl mx-auto px-6 py-12 flex flex-col items-center text-center">
+       
+        <!-- Tag Superior -->
+        <div class="mb-8">
+            <span class="border border-gray-500 rounded-full px-6 py-1 text-[10px] tracking-[0.2em] uppercase text-gray-300">
+                Apresentação Exclusiva
+            </span>
+        </div>
+
+
+        <!-- Título Principal -->
+        <h1 class="serif-font text-4xl md:text-5xl font-normal leading-tight mb-6">
+            Conheça a <span class="italic text-blue-400">Caverna</span> e como ela pode <br class="hidden md:block"> organizar seu projeto no digital
+        </h1>
+
+
+        <!-- Subtítulo -->
+        <p class="text-gray-400 text-sm md:text-lg max-w-2xl mb-12 font-light leading-relaxed">
+            Assista com papel e caneta para anotar os insight's
+        </p>
+
+
+        <!-- Player de Vídeo Real (YouTube) -->
+        <div class="video-container w-full rounded-2xl shadow-2xl mb-12 border border-gray-800">
+            <iframe
+                class="w-full h-full"
+                src="https://www.youtube.com/embed/BLwNc9rcxCg"
+                title="YouTube video player"
+                frameborder="0"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allowfullscreen>
+            </iframe>
+        </div>
+
+
+        <!-- Botões de Ação -->
+        <div class="flex flex-col md:flex-row gap-4 w-full justify-center items-stretch">
+            <!-- Botão Azul com link da Kiwify -->
+            <a href="https://pay.kiwify.com.br/qm0ACPY" target="_blank" class="btn-common btn-blue px-8 py-4 rounded-full font-bold text-[11px] uppercase tracking-widest w-full md:w-80 text-white">
+                Quero acesso a caverna gravada
+            </a>
+           
+            <!-- Botão Verde com link para WhatsApp -->
+            <a href="https://wa.me/559899012270" target="_blank" class="btn-common btn-green px-8 py-4 rounded-full font-bold text-[11px] uppercase tracking-widest w-full md:w-80 text-white">
+                Quero saber mais da mentoria
+            </a>
+        </div>
+
+
+    </main>
+
+
+    <!-- Rodapé Atualizado -->
+    <footer class="mt-20 py-8 text-center text-gray-600 text-[10px] uppercase tracking-widest">
+        &copy; 2026 CAVERNA Todos os direitos reservados
+    </footer>
+
+
+</body>
+</html>
